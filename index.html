@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>翁婉玲｜戲曲與評論的交匯</title>
+    <style>
+        :root {
+            --ink-black: #2c2c2c;
+            --paper-white: #f5f4ef;
+            --cinnabar-red: #8a1c1c;
+            --gold: #b38b4d;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Noto Serif TC', 'PMingLiU', 'BiauKai', serif;
+            background-color: var(--paper-white);
+            color: var(--ink-black);
+            line-height: 1.8;
+            background-image: radial-gradient(#e0ded1 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 2px solid var(--gold);
+            background: linear-gradient(to bottom, rgba(245,244,239,0.8), rgba(245,244,239,1));
+        }
+        h1 {
+            font-size: 3rem;
+            letter-spacing: 0.2em;
+            margin-bottom: 10px;
+            color: var(--ink-black);
+            border-bottom: 3px solid var(--cinnabar-red);
+            padding-bottom: 10px;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            letter-spacing: 0.1em;
+            color: #555;
+        }
+        section {
+            padding: 80px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            border-bottom: 1px dashed var(--gold);
+        }
+        h2 {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--cinnabar-red);
+            margin-bottom: 40px;
+        }
+        h2::before, h2::after {
+            content: " ✤ ";
+            color: var(--gold);
+            font-size: 1.5rem;
+        }
+        .about-content ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .about-content li {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        .about-content strong {
+            color: var(--cinnabar-red);
+        }
+        .review-card {
+            background: #fff;
+            border: 1px solid var(--gold);
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.05);
+            border-radius: 4px;
+        }
+        .review-card h3 {
+            margin-top: 0;
+            color: var(--ink-black);
+        }
+        .review-card p {
+            margin: 5px 0 15px;
+        }
+        .review-card a {
+            display: inline-block;
+            margin-top: 10px;
+            color: var(--cinnabar-red);
+            text-decoration: none;
+            border-bottom: 1px solid var(--cinnabar-red);
+        }
+        .review-card a:hover {
+            background-color: var(--cinnabar-red);
+            color: #fff;
+        }
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .contact-form input, .contact-form select, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            font-family: inherit;
+            border: 1px solid #ccc;
+            background: transparent;
+            box-sizing: border-box;
+        }
+        .contact-form button {
+            padding: 10px 20px;
+            font-family: inherit;
+            background-color: var(--cinnabar-red);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            letter-spacing: 0.1em;
+            align-self: center;
+            margin-top: 10px;
+        }
+        .contact-form button:hover {
+            background-color: var(--ink-black);
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>翁婉玲</h1>
+        <p class="subtitle">戲曲與評論的交匯<br>游走於幕前與幕後，以文字凝視傳統藝術的脈動。</p>
+    </header>
+
+    <section id="about">
+        <h2>關於婉玲 ‧ 藝歷</h2>
+        <div class="about-content">
+            <ul>
+                <li><strong>【學歷】</strong> 國立臺灣藝術大學 表演藝術研究所畢業</li>
+                <li><strong>【評論實踐】</strong> 長期擔任「表演藝術評論台」專案評論人，以及台北市藝穗節評論人，持續為劇場與戲曲發聲。</li>
+                <li><strong>【教學推廣】</strong> 曾任汐止社區大學「黃梅戲唱腔班」講師，致力於傳統戲曲的傳承。</li>
+                <li><strong>【劇場實務】</strong> 具備豐富的實務經驗，曾於多齣戲劇製作中擔任導演助理與演員。</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="reviews">
+        <h2>硯底春秋 ‧ 評論集</h2>
+        
+        <div class="review-card">
+            <h3>精緻不足、功法了得的歌仔戲《賢臣迎鳳》</h3>
+            <p><strong>評析劇團：</strong>一心戲劇團</p>
+            <p>探討該劇在【陰調】、【四句聯】等傳統功法上的紮實基礎與劇情編排。</p>
+            <a href="https://pareviews.ncafroc.org.tw/comments/3ddac58c-c02a-4ca0-a947-971363156070" target="_blank">閱讀全文</a>
+        </div>
+
+        <div class="review-card">
+            <h3>就只是歌仔？《安平追想曲》</h3>
+            <p><strong>評析劇團：</strong>秀琴歌劇團</p>
+            <p>分析這部以流行歌謠改編、宛如台語音樂劇的作品中，「歌仔新調」的運用與份量。</p>
+            <a href="https://pareviews.ncafroc.org.tw/?p=2401" target="_blank">閱讀全文</a>
+        </div>
+
+        <div class="review-card">
+            <h3>新劇風味英雄劇《俠魂義膽廖添丁》</h3>
+            <p><strong>劇目特色：</strong>揉合懷舊老歌</p>
+            <p>評析劇中除了傳統曲調，如何大量揉合《長崎蝴蝶姑娘》、《南都夜曲》等懷舊老歌營造時代氛圍。</p>
+            <a href="https://pareviews.ncafroc.org.tw/?p=2304" target="_blank">閱讀全文</a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>飛鴿傳書 ‧ 邀約</h2>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('此為靜態展示頁面，表單功能需另外串接伺服器。');">
+            <input type="text" placeholder="尊姓大名" required>
+            <input type="email" placeholder="回信信箱" required>
+            <select>
+                <option value="">請選擇邀約事由</option>
+                <option value="review">評論邀稿</option>
+                <option value="teach">戲曲教學</option>
+                <option value="collaborate">劇場合作</option>
+                <option value="other">其他</option>
+            </select>
+            <textarea rows="5" placeholder="詳細內容..." required></textarea>
+            <button type="submit"> 落款送出 </button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2026 翁婉玲. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
